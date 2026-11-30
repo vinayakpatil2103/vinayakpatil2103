@@ -6,7 +6,7 @@ I'm a passionate java developer interested in building scalable Web applications
 
 - 🔭 I'm currently working on Java Development projects.
 - 🌱 I'm currently learning **Spring Boot, REST APIs, and React.js**.
-- 💬 Ask me about **Java, SQL, Spring Boot, HTML, CSS, JavaScript, and React**.
+- 💬 Ask me about **Java, SQL/MySql, Spring Boot, HTML, CSS, JavaScript, and React**.
 - 🛠️ Tools: Git, GitHub, IntelliJ IDEA, VS Code, MySQL, Maven, Postman.
 - 📫 Connect with me: LinkedIn | GitHub
 - ⚡ Fun fact: Always learning, always building! 🚀
