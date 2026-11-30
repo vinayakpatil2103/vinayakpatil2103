@@ -2,7 +2,7 @@
 
 ### 💻 Java Full Stack Developer | MCA Postgraduate
 
-I'm a passionate developer interested in building scalable Web applications and learning new technologies.
+I'm a passionate java developer interested in building scalable Web applications and learning new technologies.
 
 - 🔭 I'm currently working on Java Development projects.
 - 🌱 I'm currently learning **Spring Boot, REST APIs, and React.js**.
