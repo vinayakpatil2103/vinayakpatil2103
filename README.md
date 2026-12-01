@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Vinayak Patil
+# Hi  👋, I'm Vinayak Patil
 
 ### 💻 Java Full Stack Developer | MCA Postgraduate
 
