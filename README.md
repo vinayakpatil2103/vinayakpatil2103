@@ -1,6 +1,6 @@
 # Hi  👋, I'm Vinayak Patil
 
-### 💻 Java Full Stack Developer | MCA Postgraduate
+## 💻 Java Full Stack Developer | MCA Postgraduate
 
 I'm a passionate java developer interested in building scalable Web applications and learning new technologies.
 
